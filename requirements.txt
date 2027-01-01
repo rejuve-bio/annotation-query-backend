@@ -17,7 +17,7 @@ tiktoken==0.14.0
 httpx==0.29.0
 networkx==3.4.2
 nanoid==2.0.0
-elasticsearch==9.5.1
+elasticsearch==9.6.2
 axiom-py==0.15.0
 sentry-sdk==3.1.0
 APScheduler==3.11.3
